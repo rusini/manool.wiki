@@ -41,12 +41,16 @@ The project MANOOL strives to satisfy *all* of the above goals (in that order) a
 
 Note that ease of debugging and programming defect prevention were deliberately left, however, among low-priority goals.
 
------
+## Features
 
+### Implementation Simplicity
 The author's implementation fits in less than 10 K [lines](https://en.wikipedia.org/wiki/Source_lines_of_code) of [code](https://en.wikipedia.org/wiki/Computer_code) (KLoC) in C++11 plus less than 500 LoC in MANOOL, which covers the core language as well as the [standard library](https://en.wikipedia.org/wiki/Standard_library).
 
+### Expressive Power
 MANOOL is directly suitable for accurately expressing [algorithms](https://en.wikipedia.org/wiki/Algorithm) (up to [asymptotic computational complexity](https://en.wikipedia.org/wiki/Asymptotic_computational_complexity)) as complex as those that one might find in [computer-science](https://en.wikipedia.org/wiki/Computer_science) (CS) papers where mostly some form of [high-level](https://en.wikipedia.org/wiki/High-level_programming_language) [pseudocode](https://en.wikipedia.org/wiki/Pseudocode) is encountered.
 
-According to simple synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchmark_(computing)), the MANOOL implementation executes programs notably faster than some competitors and slightly faster or on a par to other competitors.
+### Run-Time Performance
+According to simple synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchmark_(computing)), the MANOOL implementation executes programs notably faster than some competitors and slightly faster or on a par with other its competitors.
 
+### Run-Time Reliability
 When needed, MANOOL programs can recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
