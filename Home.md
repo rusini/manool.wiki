@@ -4,18 +4,22 @@ Introduction to MANOOL
 MANOOL is a [homoiconic](https://en.wikipedia.org/wiki/Homoiconicity), [dynamic](https://en.wikipedia.org/wiki/Dynamic_programming_language), and [multi-paradigm](https://en.wikipedia.org/wiki/Programming_paradigm) [general-purpose](https://en.wikipedia.org/wiki/General-purpose_programming_language) [computer](https://en.wikipedia.org/wiki/Computer) [programming](https://en.wikipedia.org/wiki/Computer_programming) [language](https://en.wikipedia.org/wiki/Programming_language) with a [functional core](https://en.wikipedia.org/wiki/Functional_programming). The author's [implementation](https://en.wikipedia.org/wiki/Implementation) of MANOOL is made for [native-code](https://en.wikipedia.org/wiki/Native_(computing)) [run-time](https://en.wikipedia.org/wiki/Run_time_(program_lifecycle_phase)) [environments](https://en.wikipedia.org/wiki/Runtime_system), is written in _idiomatic_ [C⁠++11](https://en.wikipedia.org/wiki/C%2B%2B11) (with [GCC-specific](https://en.wikipedia.org/wiki/GNU_Compiler_Collection) extensions), and currently runs under several [Unix-like](https://en.wikipedia.org/wiki/Unix-like) [operating systems](https://en.wikipedia.org/wiki/Operating_system) (OSes) on a number of [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) [instruction-set architectures](https://en.wikipedia.org/wiki/Instruction_set_architecture) (ISAs). The implementation is a [free and open-source](https://en.wikipedia.org/wiki/Free_and_open-source_software) (FOSS) [software](https://en.wikipedia.org/wiki/Software) [development tool](https://en.wikipedia.org/wiki/Programming_tool) published under the version 3 of the [GNU](https://en.wikipedia.org/wiki/GNU_Project) [General Public License](https://en.wikipedia.org/wiki/GNU_General_Public_License) (GPLv3).
 
 ## Purpose
-MANOOL is characterized as a *general-purpose* language because there is *no* particular [problem domain](https://en.wikipedia.org/wiki/Problem_domain) fixed for it, and it is instead broadly applicable across several problem domains. However, it is meant to compare and compete directly with such programming languages as [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), [PHP](https://en.wikipedia.org/wiki/PHP), [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)), [Perl](https://en.wikipedia.org/wiki/Perl), and [Tcl](https://en.wikipedia.org/wiki/Tcl) (i.e., so-called [scripting languages](https://en.wikipedia.org/wiki/Scripting_language)), or even [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)) and [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp), which somehow dooms its purpose.
+
+MANOOL is characterized as a _general-purpose_ language because there is _no_ particular [problem domain](https://en.wikipedia.org/wiki/Problem_domain) fixed for it, and it is instead broadly applicable across several problem domains. However, it is meant to compare and compete directly with such programming languages as [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), [PHP](https://en.wikipedia.org/wiki/PHP), [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)), [Perl](https://en.wikipedia.org/wiki/Perl), and [Tcl](https://en.wikipedia.org/wiki/Tcl) (i.e., so-called [scripting languages](https://en.wikipedia.org/wiki/Scripting_language)), or even [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)) and [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp), which somehow dooms its purpose.
 
 In overall, MANOOL is a practical language: it is conceived as a tool useful in the professional field of programming rather than as a proof of concept for any new programming techniques or mechanisms, although incidentally its [syntax](https://en.wikipedia.org/wiki/Syntax_(programming_languages)) and [semantics](https://en.wikipedia.org/wiki/Semantics_(computer_science)) do have a combination of unusual features.
 
 ## Motivation
+
 The project MANOOL emerged out of mere programming language enthusiasm and frustration with existing languages but is based on ideas and experience its author acquired during more than 20 years. Its design and implementation is the result of about 3.5 years of almost full-time work.
 
 ## Name
-The name “MANOOL” is a [recursive acronym](https://en.wikipedia.org/wiki/Recursive_acronym) that stands for “MAnool is Not an [Object-Oriented Language](https://en.wikipedia.org/wiki/Object-oriented_programming)!”; it is just a [pun](https://en.wikipedia.org/wiki/Pun) on the renowned marketing hype of the past.
+
+The name &ldquo;MANOOL&rdquo; is a [recursive acronym](https://en.wikipedia.org/wiki/Recursive_acronym) that stands for &ldquo;MAnool is Not an [Object-Oriented Language](https://en.wikipedia.org/wiki/Object-oriented_programming)!&rdquo;; it is just a [pun](https://en.wikipedia.org/wiki/Pun) on the renowned marketing hype of the past.
 
 ## Examples
-The following [“Hello, world!” program](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) provides a basic idea of what [programs](https://en.wikipedia.org/wiki/Computer_program) in MANOOL may look like:
+
+The following [&ldquo;Hello, world!&rdquo; program](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) provides a basic idea of what [programs](https://en.wikipedia.org/wiki/Computer_program) in MANOOL may look like:
 ~~~text
 {{extern "manool.org.18/std/0.2/all"} in WriteLine[Out; "Hello, world!"]}
 ~~~
@@ -35,6 +39,7 @@ And the following MANOOL [expression](https://en.wikipedia.org/wiki/Expression_(
 ~~~
 
 ## Goals
+
 MANOOL has explicitly stated design goals (ordered according to priority), which are
 1. [implementation simplicity](https://en.wikipedia.org/wiki/Worse_is_better) (which is the sole most important consideration in the design);
 2. [expressive power](https://en.wikipedia.org/wiki/Expressive_power_(computer_science)) (in practical sense), [usability](https://en.wikipedia.org/wiki/Usability), and general utility (value for consumers), attention to syntax and semantics details;
@@ -42,14 +47,14 @@ MANOOL has explicitly stated design goals (ordered according to priority), which
 4. [run-time performance](https://en.wikipedia.org/wiki/Benchmark_(computing)) and [scalability](https://en.wikipedia.org/wiki/Scalability); and
 5. consistency, completeness, [orthogonality](https://en.wikipedia.org/wiki/Orthogonality_(programming)) of features, and language [elegance](https://en.wikipedia.org/wiki/Elegance), conceptual [economy](https://en.wikipedia.org/wiki/Occam%27s_razor) and purity.
 
-The project MANOOL strives to satisfy *all* of the above goals (in that order) and do it *better* than existing alternatives would do!
+The project MANOOL strives to satisfy _all_ of the above goals (in that order) and do it _better_ than existing alternatives would do!
 
 Note that ease of debugging and programming defect prevention were deliberately left, however, among low-priority goals.
 
-## Features
+## Results
 
 ### Implementation Simplicity
-The author's implementation fits in less than 10 K [lines](https://en.wikipedia.org/wiki/Source_lines_of_code) of [code](https://en.wikipedia.org/wiki/Computer_code) (KLoC) in C++11 plus less than 500 LoC in MANOOL, which covers the core language as well as the [standard library](https://en.wikipedia.org/wiki/Standard_library).
+The MANOOL [translator](https://en.wikipedia.org/wiki/Translator_(computing)) fits in less than 10 K [lines](https://en.wikipedia.org/wiki/Source_lines_of_code) of [code](https://en.wikipedia.org/wiki/Computer_code) (KLOC) in C++11 plus less than 500 LOC in MANOOL, which covers the core language as well as the [standard library](https://en.wikipedia.org/wiki/Standard_library).
 
 ### Expressive Power
 MANOOL is directly suitable for accurately expressing [algorithms](https://en.wikipedia.org/wiki/Algorithm) (up to [asymptotic computational complexity](https://en.wikipedia.org/wiki/Asymptotic_computational_complexity)) as complex as those that one might find in [computer-science](https://en.wikipedia.org/wiki/Computer_science) (CS) papers where mostly some form of [high-level](https://en.wikipedia.org/wiki/High-level_programming_language) [pseudocode](https://en.wikipedia.org/wiki/Pseudocode) is encountered.
@@ -59,3 +64,25 @@ According to simple synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchma
 
 ### Run-Time Reliability
 When needed, MANOOL programs can be instructed to recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
+
+### Other Features
+
+* very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (making possible a trivial [meta-circular evaluator](https://en.wikipedia.org/wiki/Meta-circular_evaluator))
+* convenient (but completely _optional_ to use) standard library
+* computational primitives based on [Church's](https://en.wikipedia.org/wiki/Alonzo_Church) [&lambda;-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) (in the spirit of [Landin's](https://en.wikipedia.org/wiki/Peter_Landin) [ISWIM prototype language](https://en.wikipedia.org/wiki/ISWIM)/[ML-like languages](https://en.wikipedia.org/wiki/ML_(programming_language)))
+* [name bindings](https://en.wikipedia.org/wiki/Name_binding) with static (lexical) [scope](https://en.wikipedia.org/wiki/Scope_(computer_science))
+* _explicit_ [variable capture](https://en.wikipedia.org/wiki/Closure_(computer_programming)) and classification of name bindings into [compile-](https://en.wikipedia.org/wiki/Compile_time) and run-time
+* predominantly [eager (or strict) evaluation strategy](https://en.wikipedia.org/wiki/Eager_evaluation) (from the perspective of &lambda;-calculus) with possible [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
+* [compile-time evaluation](https://en.wikipedia.org/wiki/Compile_time_function_execution)
+* [Lisp-like](https://en.wikipedia.org/wiki/Lisp_(programming_language)) syntactic [macros](https://en.wikipedia.org/wiki/Macro_(computer_science)) (with optional [macro hygiene](https://en.wikipedia.org/wiki/Hygienic_macro))
+* (optionally) [self-modifying code](https://en.wikipedia.org/wiki/Self-modifying_code)
+* [block-structured](https://en.wikipedia.org/wiki/Block_(programming)) and [expression-oriented](https://en.wikipedia.org/wiki/Expression-oriented_programming_language) (from the perspective of [procedural](https://en.wikipedia.org/wiki/Procedural_programming) [imperative](https://en.wikipedia.org/wiki/Imperative_programming) programming)
+* [dynamic](https://en.wikipedia.org/wiki/Latent_typing) (latent) but [strong](https://en.wikipedia.org/wiki/Strong_and_weak_typing) [data typing](https://en.wikipedia.org/wiki/Data_type) [discipline](https://en.wikipedia.org/wiki/Type_system)
+* run-time [function](https://en.wikipedia.org/wiki/Function_overloading)/[operator](https://en.wikipedia.org/wiki/Operator_overloading) overload resolution via [dynamic single-dispatch](https://en.wikipedia.org/wiki/Dynamic_dispatch)
+* semantically [non-referential (by-value)](https://en.wikipedia.org/wiki/Reference_(computer_science)) data model encouraging (but not requiring) to use semantically [immutable](https://en.wikipedia.org/wiki/Immutable_object) [objects](https://en.wikipedia.org/wiki/Object_(computer_science)) using [automatic reference counting](https://en.wikipedia.org/wiki/Reference_counting) (ARC) and [copy-on-write](https://en.wikipedia.org/wiki/Copy-on-write) (COW) techniques
+* [move semantics](https://en.wikipedia.org/wiki/C%2B%2B11) and [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) that _emulates_ [in-place](https://en.wikipedia.org/wiki/Persistent_data_structure) [updates](https://en.wikipedia.org/wiki/Assignment_(computer_science))
+* [very high-level](https://en.wikipedia.org/wiki/Very_high-level_programming_language) [composite](https://en.wikipedia.org/wiki/Composite_data_type) [abstract data types](https://en.wikipedia.org/wiki/Abstract_data_type) (ADTs), with [comprehensions](https://en.wikipedia.org/wiki/List_comprehension) and [set-theoretic operators](https://en.wikipedia.org/wiki/Set_theoretic_programming) inspired by [math notation](https://en.wikipedia.org/wiki/Set-builder_notation) and [SETL language](https://en.wikipedia.org/wiki/SETL)
+* modular programming ([namespaces](https://en.wikipedia.org/wiki/Namespace), name binding visibility control, multiple [source files](https://en.wikipedia.org/wiki/Source_code))
+* user-defined ADTs and [data encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
+* [exception handling](https://en.wikipedia.org/wiki/Exception_handling) (with [stack unwinding](https://en.wikipedia.org/wiki/Call_stack))
+* [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) run-time environment, with no [global interpreter locks](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GILs)
