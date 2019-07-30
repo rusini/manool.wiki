@@ -8,6 +8,9 @@ MANOOL is characterized as a *general-purpose* language because there is *no* pa
 
 In overall, MANOOL is a practical language: it is conceived as a tool useful in the professional field of programming rather than as a proof of concept for any new programming techniques or mechanisms, although incidentally its [syntax](https://en.wikipedia.org/wiki/Syntax_(programming_languages)) and [semantics](https://en.wikipedia.org/wiki/Semantics_(computer_science)) do have a combination of unusual features.
 
+## Motivation
+The project MANOOL emerged out of mere programming language enthusiasm and frustration with existing languages but is based on ideas and experience its author acquired during more than 20 years. Its design and implementation is the result of about 3.5 years of almost full-time work.
+
 ## Name
 The name “MANOOL” is a [recursive acronym](https://en.wikipedia.org/wiki/Recursive_acronym) that stands for “MAnool is Not an [Object-Oriented Language](https://en.wikipedia.org/wiki/Object-oriented_programming)!”; it is just a [pun](https://en.wikipedia.org/wiki/Pun) on the renowned marketing hype of the past.
 
@@ -23,7 +26,7 @@ And the following MANOOL [expression](https://en.wikipedia.org/wiki/Expression_(
   { Fact =
     { proc { N } as
     : if N == 0 then 1 else
-      Fact[N - 1] * N
+      N * Fact[N - 1]
     }
   }
   in
@@ -55,4 +58,4 @@ MANOOL is directly suitable for accurately expressing [algorithms](https://en.wi
 According to simple synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchmark_(computing)), the MANOOL implementation executes programs notably faster than some competitors and slightly faster or on a par with other its competitors.
 
 ### Run-Time Reliability
-When needed, MANOOL programs can recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
+When needed, MANOOL programs can be instructed to recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
