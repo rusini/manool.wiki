@@ -135,10 +135,10 @@ Example:
 ~~~
 { {extern "manool.org.18/std/0.2/all"} in
 : var { Tab = {array 9 of: array 7} } in
-  Tab[0] = {array of "Red" "Orange" "Yellow" "Green" "Blue" "Indigo" "Violet"}
+  Tab[0] = {array of "Red" "Orange" "Yellow" "Green" "Blue" "Indigo" "Violet"}$
   { for { I = Range[1; Size[Tab]] } do -- fill out the table
   : for { J = Range[7]$ } do
-    Tab[I; J] = Tab[I - 1; (J - 1).Mod[7]] /*O(1)*/
+    Tab[I; J] = Tab[I - 1; (J - 1).Mod[7]] /*amortized O(1)*/
   }
 : for { I = Tab.Keys[] } do -- print the table
 : for { J = Tab[I].Keys[] } do
