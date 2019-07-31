@@ -156,7 +156,6 @@ Output:
 ~~~
 
 -----
-
 \[_**[[Previous Lesson|Examples 01]]**_\] |
 \[_**[[Next Lesson|Examples 03]]**_\] |
 \[**[[Lesson 4|Examples 04]]**\] |
