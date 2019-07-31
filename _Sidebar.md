@@ -2,5 +2,5 @@
 
 &ldquo;MAnool is Not an Object-Oriented Language!&rdquo;
 
-[[Introduction]]
+[[Introduction|Home]] | [[Tutorial|Examples 01]]
 
