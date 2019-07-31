@@ -115,4 +115,8 @@ And the following programming languages are noteworthy anti-influencers:
 
 **[MANOOL Online Evaluator](http://manool.org/eval.html)**&mdash;to execute short MANOOL programs and observe results without compiling and installing anything
 
+**[Source Code Repository](https://github.com/rusini/manool)**
+
+**[Beta Releases](https://github.com/rusini/manool/releases)**
+
 **<http://manool.org>**
