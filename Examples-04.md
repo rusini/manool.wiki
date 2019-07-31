@@ -257,3 +257,9 @@ Red -> Vermelho
 Violet -> Violeta
 Yellow -> Amarelo
 ~~~
+
+-----
+\[**[[Lesson 1|Examples 01]]**\] |
+\[**[[Lesson 2|Examples 02]]**\] |
+\[_**[[Previous Lesson|Examples 03]]**_\] |
+\[_**[[Next Lesson|Examples 05]]**_\]
