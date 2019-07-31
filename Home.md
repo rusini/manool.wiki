@@ -67,7 +67,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 
 ### Other Features
 
-* very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (with a compact [meta-circular description](https://en.wikipedia.org/wiki/Meta-circular_evaluator))
+* very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (enabling a compact [meta-circular description](https://en.wikipedia.org/wiki/Meta-circular_evaluator))
 * convenient (but completely _optional_ to use) standard library
 * computational primitives based on [Church's](https://en.wikipedia.org/wiki/Alonzo_Church) [&lambda;-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) (in the spirit of [Landin's](https://en.wikipedia.org/wiki/Peter_Landin) [ISWIM prototype language](https://en.wikipedia.org/wiki/ISWIM)/[ML-like languages](https://en.wikipedia.org/wiki/ML_(programming_language)))
 * [name bindings](https://en.wikipedia.org/wiki/Name_binding) with static (lexical) [scope](https://en.wikipedia.org/wiki/Scope_(computer_science))
