@@ -134,7 +134,7 @@ Blue, Green, Indigo, Red, Violet, Yellow
 Example:
 ~~~
 { {extern "manool.org.18/std/0.2/all"} in
-: var { Tab = {array 9 of: array 7} } in
+: var { Tab = {array 9 of: array 7}$ } in
   Tab[0] = {array of "Red" "Orange" "Yellow" "Green" "Blue" "Indigo" "Violet"}$
   { for { I = Range[1; Size[Tab]] } do -- fill out the table
   : for { J = Range[7]$ } do
