@@ -122,7 +122,6 @@ value/object
 ~~~
 
 -----
-
 \[**[[Lesson 1|Examples 01]]**\] |
 \[_**[[Previous Lesson|Examples 02]]**_\] |
 \[_**[[Next Lesson|Examples 04]]**_\] |
