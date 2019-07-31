@@ -86,7 +86,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * user-defined ADTs and [data encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 * [exception handling](https://en.wikipedia.org/wiki/Exception_handling) (with [stack unwinding](https://en.wikipedia.org/wiki/Call_stack))
 * [decimal floating-point arithmetic](https://en.wikipedia.org/wiki/Decimal_floating_point) [out-of-the-box](https://en.wikipedia.org/wiki/Out_of_the_box_(feature)) support
-* [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) run-time environment, with no [global interpreter locks](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GILs)
+* [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) implementation, [global-interpreter-lock](https://en.wikipedia.org/wiki/Global_interpreter_lock)-free (GIL-free)
 * simple [plug-in](https://en.wikipedia.org/wiki/Plug-in_(computing)) [application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface) (API)
 
 ## Influencers
@@ -115,4 +115,4 @@ And the following programming languages are notable anti-influencers:
 
 [MANOOL Online Evaluator](http://manool.org/eval.html) &mdash; to execute short MANOOL programs and observe results without compiling and installing anything
 
-
+<http://manool.org>
