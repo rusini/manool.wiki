@@ -11,7 +11,7 @@ In overall, MANOOL is a practical language: it is conceived as a tool useful in 
 
 ## Motivation
 
-The project MANOOL emerged out of mere programming language enthusiasm and frustration with existing languages but is based on ideas and experience its author acquired during more than 20 years. Its design and implementation is the result of about 3.5 years of almost full-time work.
+The project MANOOL emerged out of mere programming language enthusiasm and frustration with existing languages but is based on ideas and experience its author acquired throughout more than 20 years. Its design and implementation is the result of about 3.5 years of almost full-time work.
 
 ## Name
 
@@ -74,7 +74,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * _explicit_ [variable capture](https://en.wikipedia.org/wiki/Closure_(computer_programming)) and classification of name bindings into [compile-](https://en.wikipedia.org/wiki/Compile_time) and run-time
 * predominantly [eager (or strict) evaluation strategy](https://en.wikipedia.org/wiki/Eager_evaluation) (from the perspective of &lambda;-calculus) with possible [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
 * [compile-time evaluation](https://en.wikipedia.org/wiki/Compile_time_function_execution)
-* [Lisp-like](https://en.wikipedia.org/wiki/Lisp_(programming_language)) syntactic [macros](https://en.wikipedia.org/wiki/Macro_(computer_science)) (with optional [macro hygiene](https://en.wikipedia.org/wiki/Hygienic_macro))
+* [Lisp](https://en.wikipedia.org/wiki/Lisp_(programming_language))-like syntactic [macros](https://en.wikipedia.org/wiki/Macro_(computer_science)) (with optional [macro hygiene](https://en.wikipedia.org/wiki/Hygienic_macro))
 * (optionally) [self-modifying code](https://en.wikipedia.org/wiki/Self-modifying_code)
 * [block-structured](https://en.wikipedia.org/wiki/Block_(programming)) and [expression-oriented](https://en.wikipedia.org/wiki/Expression-oriented_programming_language) (from the perspective of [procedural](https://en.wikipedia.org/wiki/Procedural_programming) [imperative](https://en.wikipedia.org/wiki/Imperative_programming) programming)
 * [dynamic](https://en.wikipedia.org/wiki/Latent_typing) (latent) but [strong](https://en.wikipedia.org/wiki/Strong_and_weak_typing) [data typing](https://en.wikipedia.org/wiki/Data_type) [discipline](https://en.wikipedia.org/wiki/Type_system)
@@ -86,7 +86,8 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * user-defined ADTs and [data encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 * [exception handling](https://en.wikipedia.org/wiki/Exception_handling) (with [stack unwinding](https://en.wikipedia.org/wiki/Call_stack))
 * [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) run-time environment, with no [global interpreter locks](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GILs)
-* decimal floating-point arithmetic out-of-the-box
+* [decimal floating-point arithmetic](https://en.wikipedia.org/wiki/Decimal_floating_point) out-of-the-box
+* simple C++ [plug-in](https://en.wikipedia.org/wiki/Plug-in_(computing)) [application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface) (API)
 
 ## Influencers
 
