@@ -225,3 +225,33 @@ Red -> Vermelho
 Violet -> Violeta
 Yellow -> Amarelo
 ~~~
+
+### Nested Aggregates
+Example:
+~~~
+{ {extern "manool.org.18/std/0.2/all"} in
+: var { Tab = {array 7 of: array 7} } in
+  Tab[0] = {array of "Red" "Orange" "Yellow" "Green" "Blue" "Indigo" "Violet"}
+  { for { I = Range[1; Size[Tab]] } do -- fill out the table
+  : for { J = Range[7] } do
+    Tab[I; J] = Tab[I - 1; (J - 1).Mod[7]] /*O(1)*/
+  }
+: for { I = Tab.Keys[] } do -- print the table
+: for { J = Tab[I].Keys[] } do
+  Out.Write[Tab[I; J]]
+: if J < Tab[I].Size[] - 1 then
+  Out.Write[" "]
+  else
+  Out.WriteLine[]
+}
+~~~
+Output:
+~~~
+Red Orange Yellow Green Blue Indigo Violet
+Violet Red Orange Yellow Green Blue Indigo
+Indigo Violet Red Orange Yellow Green Blue
+Blue Indigo Violet Red Orange Yellow Green
+Green Blue Indigo Violet Red Orange Yellow
+Yellow Green Blue Indigo Violet Red Orange
+Orange Yellow Green Blue Indigo Violet Red
+~~~
