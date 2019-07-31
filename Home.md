@@ -93,9 +93,9 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 
 The following languages (in alphabetical order) have driven most inspiration for the language:  
 * [Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)), [APL](https://en.wikipedia.org/wiki/APL_(programming_language))
-*[C++](https://en.wikipedia.org/wiki/C%2B%2B), [Clojure](https://en.wikipedia.org/wiki/Clojure), [CLU](https://en.wikipedia.org/wiki/CLU_(programming_language)), [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp)
+* [C++](https://en.wikipedia.org/wiki/C%2B%2B), [Clojure](https://en.wikipedia.org/wiki/Clojure), [CLU](https://en.wikipedia.org/wiki/CLU_(programming_language)), [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp)
 * [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language))
-*[Haskell](https://en.wikipedia.org/wiki/Haskell_(programming_language))
+* [Haskell](https://en.wikipedia.org/wiki/Haskell_(programming_language))
 * [ISWIM](https://en.wikipedia.org/wiki/ISWIM)
 * [Kernel](https://en.wikipedia.org/wiki/Kernel_(programming_language))
 * [Modula-2](https://en.wikipedia.org/wiki/Modula-2)
@@ -105,4 +105,4 @@ The following languages (in alphabetical order) have driven most inspiration for
 * [Tcl](https://en.wikipedia.org/wiki/Tcl).
 
 The following languages are notable anti-influencers:  
-[C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [PHP](https://en.wikipedia.org/wiki/PHP).
+* [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [PHP](https://en.wikipedia.org/wiki/PHP).
