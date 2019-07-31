@@ -11,7 +11,7 @@ In overall, MANOOL is a practical language: it is conceived as a tool useful in 
 
 ## Motivation
 
-The project MANOOL emerged out of mere programming language enthusiasm and frustration with existing languages but is based on ideas and experience its author acquired throughout more than 20 years. Its design and implementation is the result of about 3.5 years of almost full-time work.
+The project MANOOL emerged out of mere programming language enthusiasm and frustration with existing languages but is based on ideas and experience its author acquired throughout more than 25 years. Its design and implementation is the result of about 3.5 years of almost full-time work.
 
 ## Name
 
