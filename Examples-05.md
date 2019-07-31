@@ -126,6 +126,15 @@ Example:
   } -- scope
 }
 ~~~
+Output:
+~~~
+A = 1/2
+B = 3/4
+A + B = 5/4
+A - B = -1/4
+A * B = 3/8
+A / B = 2/3
+~~~
 
 -----
 \[**[[Lesson 1|Examples 01]]**\] |
