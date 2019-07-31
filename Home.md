@@ -101,7 +101,7 @@ The following languages (in alphabetical order) have driven most inspiration for
 * [Modula-2](https://en.wikipedia.org/wiki/Modula-2)
 * [Oberon](https://en.wikipedia.org/wiki/Oberon_(programming_language))
 * [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), [Perl](https://en.wikipedia.org/wiki/Perl), [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
-* [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)), [SETL2](https://en.wikipedia.org/wiki/SETL), [Self](https://en.wikipedia.org/wiki/Self_(programming_language)), [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk), [Standard ML](https://en.wikipedia.org/wiki/Standard_ML)
+* [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)), [Self](https://en.wikipedia.org/wiki/Self_(programming_language)), [SETL2](https://en.wikipedia.org/wiki/SETL), [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk), [Standard ML](https://en.wikipedia.org/wiki/Standard_ML)
 * [Tcl](https://en.wikipedia.org/wiki/Tcl)
 
 The following languages are notable anti-influencers:  
