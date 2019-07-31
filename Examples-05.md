@@ -131,5 +131,4 @@ Example:
 \[ **[[Lesson 1|Examples 01]]** \] |
 \[ **[[Lesson 2|Examples 02]]** \] |
 \[ **[[Lesson 3|Examples 03]]** \] |
-\[ _**[[Previous Lesson|Examples 04]]**_ \] |
-\[ **[[Introduction|Home]]** \]
+\[ _**[[Previous Lesson|Examples 04]]**_ \]
