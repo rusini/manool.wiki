@@ -166,3 +166,10 @@ Hello, world!
 Nil Nil Nil Nil Nil
 value/object WriteLine + ~ Foo Bar
 ~~~
+
+-----
+
+\[_**[[Next Lesson|Examples 02]]**_\] |
+\[**[[Lesson 3|Examples 03]]**\] |
+\[**[[Lesson 4|Examples 04]]**\] |
+\[**[[Lesson 5|Examples 05]]**\]
