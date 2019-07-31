@@ -87,12 +87,22 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * [exception handling](https://en.wikipedia.org/wiki/Exception_handling) (with [stack unwinding](https://en.wikipedia.org/wiki/Call_stack))
 * [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) run-time environment, with no [global interpreter locks](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GILs)
 * [decimal floating-point arithmetic](https://en.wikipedia.org/wiki/Decimal_floating_point) out-of-the-box
-* simple C++ [plug-in](https://en.wikipedia.org/wiki/Plug-in_(computing)) [application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface) (API)
+* simple [plug-in](https://en.wikipedia.org/wiki/Plug-in_(computing)) [application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface) (API)
 
 ## Influencers
 
 The following languages (in alphabetical order) have driven most inspiration for the language:  
-[Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)), [APL](https://en.wikipedia.org/wiki/APL_(programming_language)), [C++](https://en.wikipedia.org/wiki/C%2B%2B), [Clojure](https://en.wikipedia.org/wiki/Clojure), [CLU](https://en.wikipedia.org/wiki/CLU_(programming_language)), [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp), [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)), [Haskell](https://en.wikipedia.org/wiki/Haskell_(programming_language)), [ISWIM](https://en.wikipedia.org/wiki/ISWIM), [Kernel](https://en.wikipedia.org/wiki/Kernel_(programming_language)), [Modula-2](https://en.wikipedia.org/wiki/Modula-2), [Oberon](https://en.wikipedia.org/wiki/Oberon_(programming_language)), [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), [Perl](https://en.wikipedia.org/wiki/Perl), [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)), [SETL2](https://en.wikipedia.org/wiki/SETL), [Self](https://en.wikipedia.org/wiki/Self_(programming_language)), [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk), [Standard ML](https://en.wikipedia.org/wiki/Standard_ML), [Tcl](https://en.wikipedia.org/wiki/Tcl).
+* [Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)), [APL](https://en.wikipedia.org/wiki/APL_(programming_language))
+*[C++](https://en.wikipedia.org/wiki/C%2B%2B), [Clojure](https://en.wikipedia.org/wiki/Clojure), [CLU](https://en.wikipedia.org/wiki/CLU_(programming_language)), [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp)
+* [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language))
+*[Haskell](https://en.wikipedia.org/wiki/Haskell_(programming_language))
+* [ISWIM](https://en.wikipedia.org/wiki/ISWIM)
+* [Kernel](https://en.wikipedia.org/wiki/Kernel_(programming_language))
+* [Modula-2](https://en.wikipedia.org/wiki/Modula-2)
+* [Oberon](https://en.wikipedia.org/wiki/Oberon_(programming_language))
+* [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), [Perl](https://en.wikipedia.org/wiki/Perl), [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
+* [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)), [SETL2](https://en.wikipedia.org/wiki/SETL), [Self](https://en.wikipedia.org/wiki/Self_(programming_language)), [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk), [Standard ML](https://en.wikipedia.org/wiki/Standard_ML)
+* [Tcl](https://en.wikipedia.org/wiki/Tcl).
 
 The following languages are notable anti-influencers:  
 [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [PHP](https://en.wikipedia.org/wiki/PHP).
