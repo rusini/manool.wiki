@@ -111,9 +111,9 @@ And the following programming languages are noteworthy anti-influencers:
 
 # References
 
-**[[Examples|Examples 01]]**/Tutorial
+**[[Examples|Examples 01]]**&mdash;Tutorial
 
-**[MANOOL Online Evaluator](http://manool.org/eval.html)**&mdash;to execute short MANOOL programs and observe results without compiling and installing anything
+**[Online Evaluator](http://manool.org/eval.html)**&mdash;to execute short MANOOL programs and observe results without compiling and installing anything
 
 **[Source Code Repository](https://github.com/rusini/manool)**
 
