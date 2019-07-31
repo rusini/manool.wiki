@@ -86,6 +86,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * user-defined ADTs and [data encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 * [exception handling](https://en.wikipedia.org/wiki/Exception_handling) (with [stack unwinding](https://en.wikipedia.org/wiki/Call_stack))
 * [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) run-time environment, with no [global interpreter locks](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GILs)
+* decimal floating-point arithmetic out-of-the-box
 
 ## Influencers
 
