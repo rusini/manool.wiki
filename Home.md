@@ -106,3 +106,13 @@ The following programming languages have driven most inspiration for MANOOL (in 
 
 And the following programming languages are notable anti-influencers:
 * [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [PHP](https://en.wikipedia.org/wiki/PHP)
+
+-----
+
+# References
+
+[[Examples 01|Examples/Tutorial]]
+
+[MANOOL Online Evaluator](http://manool.org/eval.html) &mdash; to execute short MANOOL programs and observe results without compiling and installing anything
+
+
