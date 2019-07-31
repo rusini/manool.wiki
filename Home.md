@@ -1,3 +1,5 @@
+![MANOOL Logo](https://sourceforge.net/p/manool/icon?1481056607)
+
 Introduction to MANOOL
 ======================
 
