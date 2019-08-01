@@ -42,7 +42,7 @@ It is worth to observe that while source code in MANOOL may look at first sight 
 
 ## Goals
 
-MANOOL has explicitly stated design goals (ordered according to priority), which are
+MANOOL has _explicitly_ stated design goals (ordered according to priority), which are
 1. [implementation simplicity](https://en.wikipedia.org/wiki/Worse_is_better) (which is the sole most important consideration in the design);
 2. [expressive power](https://en.wikipedia.org/wiki/Expressive_power_(computer_science)) (in practical sense), [usability](https://en.wikipedia.org/wiki/Usability), and general utility (value for consumers); attention to syntax and semantics details;
 3. [correctness](https://en.wikipedia.org/wiki/Correctness_(computer_science)), [security](https://en.wikipedia.org/wiki/Secure_coding), and overall [quality](https://en.wikipedia.org/wiki/Software_quality) of implementation; [run-time](https://en.wikipedia.org/wiki/Run_time_(program_lifecycle_phase)) [reliability](https://en.wikipedia.org/wiki/Reliability_engineering);
