@@ -128,4 +128,4 @@ See Also
 
 **<http://manool.org>**
 
-**<info@manool.org>**&mdash;e-mail for questions
+**<info@manool.org>**&mdash;contact email address
