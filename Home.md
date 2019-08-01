@@ -123,3 +123,5 @@ See Also
 **[Beta Releases](https://github.com/rusini/manool/releases)**
 
 **<http://manool.org>**
+
+**<info@manool.org>**&mdash;e-mail for questions
