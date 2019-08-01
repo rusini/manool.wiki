@@ -94,7 +94,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 
 ## Influencers
 
-The following programming languages have driven most inspiration for MANOOL (in alphabetical order):
+The following programming languages have driven major inspiration for MANOOL (in alphabetical order):
 * [Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)), [APL](https://en.wikipedia.org/wiki/APL_(programming_language))
 * [C++](https://en.wikipedia.org/wiki/C%2B%2B), [Clojure](https://en.wikipedia.org/wiki/Clojure), [CLU](https://en.wikipedia.org/wiki/CLU_(programming_language)), [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp)
 * [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language))
