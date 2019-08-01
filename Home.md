@@ -77,7 +77,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * computational primitives based on [Church's](https://en.wikipedia.org/wiki/Alonzo_Church) [&lambda;-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) (in the spirit of [Landin's](https://en.wikipedia.org/wiki/Peter_Landin) [ISWIM](https://en.wikipedia.org/wiki/ISWIM) prototype language/[ML](https://en.wikipedia.org/wiki/ML_(programming_language))-like languages)
 * [name bindings](https://en.wikipedia.org/wiki/Name_binding) with static (lexical) [scope](https://en.wikipedia.org/wiki/Scope_(computer_science))
 * _explicit_ [variable capture](https://en.wikipedia.org/wiki/Closure_(computer_programming)) and classification of name bindings into [compile-](https://en.wikipedia.org/wiki/Compile_time) and run-time
-* mainly [eager (or strict) evaluation strategy](https://en.wikipedia.org/wiki/Eager_evaluation) (from the perspective of &lambda;-calculus) with possible [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
+* mainly [eager (strict) evaluation strategy](https://en.wikipedia.org/wiki/Eager_evaluation) (from the perspective of &lambda;-calculus) with possible [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
 * [compile-time evaluation](https://en.wikipedia.org/wiki/Compile_time_function_execution)
 * [metaprogramming](https://en.wikipedia.org/wiki/Metaprogramming): [Lisp](https://en.wikipedia.org/wiki/Lisp_(programming_language))-like syntactic [macros](https://en.wikipedia.org/wiki/Macro_(computer_science)) (with optional [macro hygiene](https://en.wikipedia.org/wiki/Hygienic_macro))
 * (optionally) [self-modifying code](https://en.wikipedia.org/wiki/Self-modifying_code)
