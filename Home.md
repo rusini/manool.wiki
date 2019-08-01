@@ -72,7 +72,7 @@ According to simple synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchma
 When needed, MANOOL programs can be instructed to recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
 
 ### Other Features
-* very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (up to a point where a [meta-circular](https://en.wikipedia.org/wiki/Meta-circular_evaluator) specification might be appropriate)
+* very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (up to a point where a [meta-circular specification](https://en.wikipedia.org/wiki/Meta-circular_evaluator) might be appropriate)
 * convenient standard library (but completely _optional_ to use)
 * computational primitives based on [Church's](https://en.wikipedia.org/wiki/Alonzo_Church) [&lambda;-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) (in the spirit of [Landin's](https://en.wikipedia.org/wiki/Peter_Landin) [ISWIM](https://en.wikipedia.org/wiki/ISWIM) prototype language/[ML](https://en.wikipedia.org/wiki/ML_(programming_language))-like languages)
 * [name bindings](https://en.wikipedia.org/wiki/Name_binding) with static (lexical) [scope](https://en.wikipedia.org/wiki/Scope_(computer_science))
@@ -91,7 +91,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * modular programming: [namespaces](https://en.wikipedia.org/wiki/Namespace), name binding visibility control, multiple [source files](https://en.wikipedia.org/wiki/Source_code)
 * user-defined abstract data types: [data encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)) (with visibility control)
 * [exception handling](https://en.wikipedia.org/wiki/Exception_handling) (with stack unwinding)
-* [decimal](https://en.wikipedia.org/wiki/Decimal_floating_point) [floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic) arithmetic ([out-of-the-box](https://en.wikipedia.org/wiki/Out_of_the_box_(feature)))
+* [decimal](https://en.wikipedia.org/wiki/Decimal_floating_point) [floating-point arithmetic](https://en.wikipedia.org/wiki/Floating-point_arithmetic) ([out-of-the-box](https://en.wikipedia.org/wiki/Out_of_the_box_(feature)))
 * [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) implementation, free from [global interpreter lock](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GIL)
 * simple [plug-in](https://en.wikipedia.org/wiki/Plug-in_(computing)) [application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface) (API)
 
