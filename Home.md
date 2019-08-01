@@ -68,7 +68,6 @@ According to simple synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchma
 When needed, MANOOL programs can be instructed to recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
 
 ### Other Features
-
 * very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (up to a point where a [meta-circular](https://en.wikipedia.org/wiki/Meta-circular_evaluator) specification might be appropriate)
 * convenient standard library (but in effect _optional_ to use)
 * computational primitives based on [Church's](https://en.wikipedia.org/wiki/Alonzo_Church) [&lambda;-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) (in the spirit of [Landin's](https://en.wikipedia.org/wiki/Peter_Landin) [ISWIM](https://en.wikipedia.org/wiki/ISWIM) prototype language/[ML](https://en.wikipedia.org/wiki/ML_(programming_language))-like languages)
@@ -112,11 +111,12 @@ And the following programming languages are noteworthy anti-influencers:
 
 -----
 
-# References
+References
+==========
 
 **[[Examples|Examples 01]]**&mdash;tutorial
 
-**[Online Evaluator](http://manool.org/eval.html)**&mdash; to execute short programs in MANOOL and examine results without actually installing or compiling anything yourself
+**[Online Evaluator](http://manool.org/eval.html)**&mdash;to execute short programs in MANOOL and examine results without actually installing or compiling anything yourself
 
 **[Source Code Repository](https://github.com/rusini/manool)**
 
