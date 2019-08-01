@@ -82,7 +82,7 @@ Violet
 Yellow
 ~~~
 
-### Updates and Iteration over Lazily Evaluated Slices
+### Partial Updates and Iteration over Lazily Evaluated Slices
 Example:
 ~~~
 { {extern "manool.org.18/std/0.2/all"} in
