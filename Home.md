@@ -75,7 +75,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (up to a point where a [meta-circular specification](https://en.wikipedia.org/wiki/Meta-circular_evaluator) might be appropriate)
 * convenient standard library (but completely _optional_ to use)
 * computational primitives based on [Church's](https://en.wikipedia.org/wiki/Alonzo_Church) [&lambda;-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) (in the spirit of [Landin's](https://en.wikipedia.org/wiki/Peter_Landin) [ISWIM](https://en.wikipedia.org/wiki/ISWIM) prototype language/[ML](https://en.wikipedia.org/wiki/ML_(programming_language))-like languages)
-* [name bindings](https://en.wikipedia.org/wiki/Name_binding) with static (lexical) [scope](https://en.wikipedia.org/wiki/Scope_(computer_science))
+* [name bindings](https://en.wikipedia.org/wiki/Name_binding) with [static (lexical) scope](https://en.wikipedia.org/wiki/Scope_(computer_science))
 * _explicit_ [variable capture](https://en.wikipedia.org/wiki/Closure_(computer_programming)) and classification of name bindings into [compile-](https://en.wikipedia.org/wiki/Compile_time) and run-time
 * mainly [eager (strict) evaluation strategy](https://en.wikipedia.org/wiki/Eager_evaluation) (from the perspective of &lambda;-calculus) with possible [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
 * [compile-time evaluation](https://en.wikipedia.org/wiki/Compile_time_function_execution)
