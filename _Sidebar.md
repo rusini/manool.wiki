@@ -3,4 +3,3 @@
 &ldquo;MAnool is Not an Object-Oriented Language!&rdquo;
 
 \[**[[Introduction|Home]]**\] | \[**[[Examples|Examples 01]]**\]
-
