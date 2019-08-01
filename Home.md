@@ -38,6 +38,8 @@ And the following MANOOL [expression](https://en.wikipedia.org/wiki/Expression_(
 }
 ~~~
 
+It is worth to observe that while source code in MANOOL may look at first sight unfamiliar or even awkward, there are really good reasons behind it as the syntax of MANOOL is a result of many design compromises. However, as in the case with [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk), the syntax of MANOOL is actually so simple that it could be described on a postcard.
+
 ## Goals
 
 MANOOL has explicitly stated design goals (ordered according to priority), which are
