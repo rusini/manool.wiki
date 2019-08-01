@@ -1,3 +1,7 @@
+*My name is Alex Protasov (AKA @rusini) and I have designed and implemented a brand new programming language called MANOOL.*
+
+-----
+
 ![MANOOL Logo](https://sourceforge.net/p/manool/icon?1481056607) Introduction to MANOOL
 =======================================================================================
 
