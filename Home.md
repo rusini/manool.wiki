@@ -87,7 +87,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * modular programming: [namespaces](https://en.wikipedia.org/wiki/Namespace), name binding visibility control, multiple [source files](https://en.wikipedia.org/wiki/Source_code)
 * user-defined abstract data types: [data encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)) (with visibility control)
 * [exception handling](https://en.wikipedia.org/wiki/Exception_handling) (with stack unwinding)
-* [decimal floating-point arithmetic](https://en.wikipedia.org/wiki/Decimal_floating_point) [out-of-the-box](https://en.wikipedia.org/wiki/Out_of_the_box_(feature)) support
+* [decimal floating-point arithmetic](https://en.wikipedia.org/wiki/Decimal_floating_point) ([out-of-the-box](https://en.wikipedia.org/wiki/Out_of_the_box_(feature)))
 * [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) implementation, free from [global interpreter lock](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GIL)
 * simple [plug-in](https://en.wikipedia.org/wiki/Plug-in_(computing)) [application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface) (API)
 
