@@ -100,7 +100,7 @@ The following programming languages have driven most inspiration for MANOOL (in 
 * [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language))
 * [Haskell](https://en.wikipedia.org/wiki/Haskell_(programming_language))
 * [ISWIM](https://en.wikipedia.org/wiki/ISWIM)
-* [Kernel](https://en.wikipedia.org/wiki/Kernel_(programming_language))
+* [Kernel](https://en.wikipedia.org/wiki/Kernel_(programming_language)) (<http://klisp.org>)
 * [Modula-2](https://en.wikipedia.org/wiki/Modula-2)
 * [Oberon](https://en.wikipedia.org/wiki/Oberon_(programming_language))
 * [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), [Perl](https://en.wikipedia.org/wiki/Perl), [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
