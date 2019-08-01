@@ -56,7 +56,7 @@ Note that ease of debugging and programming defect prevention were deliberately 
 ## Results
 
 ### Implementation Simplicity
-The MANOOL [translator](https://en.wikipedia.org/wiki/Translator_(computing)) fits in less than 10 K [lines](https://en.wikipedia.org/wiki/Source_lines_of_code) of [code](https://en.wikipedia.org/wiki/Computer_code) (KLOC) in C++11 plus less than 500 LOC in MANOOL, which covers the core language as well as the [standard library](https://en.wikipedia.org/wiki/Standard_library).
+The MANOOL [translator](https://en.wikipedia.org/wiki/Translator_(computing)) fits in less than 10 K [lines](https://en.wikipedia.org/wiki/Source_lines_of_code) of [code](https://en.wikipedia.org/wiki/Computer_code) (KLOC) in C++11 plus less than 500 LOC in MANOOL, which covers the core language as well as the [standard](https://en.wikipedia.org/wiki/Standard_library) [library](https://en.wikipedia.org/wiki/Library_(computing)).
 
 ### Expressive Power
 MANOOL is directly suitable for accurately expressing [algorithms](https://en.wikipedia.org/wiki/Algorithm) (up to [asymptotic computational complexity](https://en.wikipedia.org/wiki/Asymptotic_computational_complexity)) as complex as those that one might find in [computer-science](https://en.wikipedia.org/wiki/Computer_science) (CS) papers where mostly some form of [high-level](https://en.wikipedia.org/wiki/High-level_programming_language) [pseudocode](https://en.wikipedia.org/wiki/Pseudocode) is encountered.
