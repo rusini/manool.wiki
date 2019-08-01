@@ -47,7 +47,7 @@ MANOOL has explicitly stated design goals (ordered according to priority), which
 2. [expressive power](https://en.wikipedia.org/wiki/Expressive_power_(computer_science)) (in practical sense), [usability](https://en.wikipedia.org/wiki/Usability), and general utility (value for consumers); attention to syntax and semantics details;
 3. [correctness](https://en.wikipedia.org/wiki/Correctness_(computer_science)), [security](https://en.wikipedia.org/wiki/Secure_coding), and overall [quality](https://en.wikipedia.org/wiki/Software_quality) of implementation; [run-time](https://en.wikipedia.org/wiki/Run_time_(program_lifecycle_phase)) [reliability](https://en.wikipedia.org/wiki/Reliability_engineering);
 4. [run-time performance](https://en.wikipedia.org/wiki/Benchmark_(computing)) and [scalability](https://en.wikipedia.org/wiki/Scalability); and
-5. consistency, completeness, [orthogonality](https://en.wikipedia.org/wiki/Orthogonality_(programming)) of features, and language [elegance](https://en.wikipedia.org/wiki/Elegance); conceptual [economy](https://en.wikipedia.org/wiki/Occam%27s_razor) and purity.
+5. consistency, completeness, [orthogonality](https://en.wikipedia.org/wiki/Orthogonality_(programming)) of features and language [elegance](https://en.wikipedia.org/wiki/Elegance); conceptual [economy](https://en.wikipedia.org/wiki/Occam%27s_razor) and purity.
 
 The project MANOOL strives to satisfy _all_ of the above goals (in that order) and do it _better_ than existing alternatives would do!
 
