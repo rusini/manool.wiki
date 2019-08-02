@@ -1,4 +1,4 @@
-*My name is Alex Protasov (AKA [rusini](https://github.com/rusini)) and I have designed and implemented a brand new programming language called MANOOL...*
+*My name is Alex Protasov (AKA [rusini](https://github.com/rusini)) and I have designed and implemented a brand-new programming language called MANOOL...*
 
 -----
 
