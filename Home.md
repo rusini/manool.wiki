@@ -19,7 +19,7 @@ The project MANOOL emerged out of mere programming language enthusiasm and frust
 
 ## Name
 
-The name &ldquo;MANOOL&rdquo; is a [recursive acronym](https://en.wikipedia.org/wiki/Recursive_acronym) that stands for &ldquo;MAnool is Not an [Object-Oriented Language](https://en.wikipedia.org/wiki/Object-oriented_programming)!&rdquo;; it is just a [pun](https://en.wikipedia.org/wiki/Pun) on the renowned marketing hype of the past.
+The name &ldquo;MANOOL&rdquo; is a [recursive acronym](https://en.wikipedia.org/wiki/Recursive_acronym) that stands for &ldquo;MAnool is Not an [Object-Oriented Language](https://en.wikipedia.org/wiki/Object-oriented_language)!&rdquo;; it is just a [pun](https://en.wikipedia.org/wiki/Pun) on the renowned marketing hype of the past.
 
 ## Examples
 
