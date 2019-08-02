@@ -28,7 +28,7 @@ The following [&ldquo;Hello, world!&rdquo; program](https://en.wikipedia.org/wik
 {{extern "manool.org.18/std/0.2/all"} in WriteLine[Out; "Hello, world!"]}
 ~~~
 
-And the following MANOOL [expression](https://en.wikipedia.org/wiki/Expression_(computer_science)) evaluates to a ([recursive](https://en.wikipedia.org/wiki/Recursion_(computer_science))) MANOOL [procedure](https://en.wikipedia.org/wiki/Subroutine) (a function in more conventional terminology) used to calculate the [factorial](https://en.wikipedia.org/wiki/Factorial) of an [integral](https://en.wikipedia.org/wiki/Integer) [argument](https://en.wikipedia.org/wiki/Parameter_(computer_programming)):
+And the following MANOOL [expression](https://en.wikipedia.org/wiki/Expression_(computer_science)) evaluates to a ([recursive](https://en.wikipedia.org/wiki/Recursion_(computer_science))) MANOOL [procedure](https://en.wikipedia.org/wiki/Procedure_(computer_science)) (a function in more conventional terminology) used to calculate the [factorial](https://en.wikipedia.org/wiki/Factorial) of an [integral](https://en.wikipedia.org/wiki/Integer) [argument](https://en.wikipedia.org/wiki/Parameter_(computer_programming)):
 ~~~text
 { let rec
   { Fact =
