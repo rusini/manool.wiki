@@ -55,7 +55,7 @@ MANOOL has _explicitly_ stated design goals (ordered according to priority), whi
 
 The project MANOOL strives to satisfy _all_ of the above goals (in that order) and do it _better_ than existing alternatives would do!
 
-Note that quality of [diagnostics](https://en.wikipedia.org/wiki/Diagnostics) and coding defect prevention were deliberately left, however, among low-priority goals.
+Note that quality of [diagnostics](https://en.wikipedia.org/wiki/Diagnostics) and [coding defect](https://en.wikipedia.org/wiki/Software_defect) prevention were deliberately left, however, among low-priority goals.
 
 ## Results
 
