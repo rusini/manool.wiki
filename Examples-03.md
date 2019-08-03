@@ -15,7 +15,7 @@ Foo False True True
 Example:
 ~~~
 { {extern "manool.org.18/std/0.2/all"} in
-  Out.WriteLine[Foo'; " "; (&)'; then'] -- (') is a postfix operator
+  Out.WriteLine[Foo'; " "; (&)'; " "; then'] -- (') is a postfix operator
 }
 ~~~
 Output:
