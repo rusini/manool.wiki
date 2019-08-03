@@ -138,11 +138,13 @@ Example:
   Tab[0] = {array of "Red" "Orange" "Yellow" "Green" "Blue" "Indigo" "Violet"}$
   { for { I = Range[1; Size[Tab]] } do -- fill out the table
   : for { J = Range[7]$ } do
-    Tab[I; J] = Tab[I - 1; (J - 1).Mod[7]] /*amortized O(1)*/
+    Tab[I; J] = Tab[I - 1; (J - 1).Mod[7]] /*amortized O(1)*/ -- shorthand for:
+    /* Tab[I][J] = Tab[I - 1][(J - 1).Mod[7]] */ -- (but faster)
   }
 : for { I = Tab.Keys[] } do -- print the table
 : for { J = Tab[I].Keys[] } do
-  Out.Write[Tab[I; J] /*O(1)*/]
+  Out.Write[Tab[I; J] /*O(1)*/] -- shorthand for:
+  /* Out.Write[Tab[I][J]] */ -- (but faster)
 : if J < Tab[I].Size[] - 1 then
   Out.Write[" "]
   else
