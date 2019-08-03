@@ -78,7 +78,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * [name bindings](https://en.wikipedia.org/wiki/Name_binding) with [static (lexical) scope](https://en.wikipedia.org/wiki/Static_scope)
 * _explicit_ [variable capture](https://en.wikipedia.org/wiki/Closure_(computer_programming)) and classification of name bindings into [compile-](https://en.wikipedia.org/wiki/Compile_time) and run-time
 * mainly [eager (strict) evaluation strategy](https://en.wikipedia.org/wiki/Eager_evaluation) (from the perspective of &lambda;-calculus) with possible [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
-* [compile-time evaluation](https://en.wikipedia.org/wiki/Compile_time_function_execution)
+* [compile-time evaluation](https://en.wikipedia.org/wiki/General_constant_expressions)
 * [metaprogramming](https://en.wikipedia.org/wiki/Metaprogramming): [Lisp](https://en.wikipedia.org/wiki/Lisp_(programming_language))-like syntactic [macros](https://en.wikipedia.org/wiki/Macro_(computer_science)) (with optional [macro hygiene](https://en.wikipedia.org/wiki/Hygienic_macro))
 * (optionally) [self-modifying code](https://en.wikipedia.org/wiki/Self-modifying_code)
 * [block-structured](https://en.wikipedia.org/wiki/Block_(programming)) and [expression-oriented](https://en.wikipedia.org/wiki/Expression-oriented_programming_language) (from the perspective of [procedural](https://en.wikipedia.org/wiki/Procedural_programming) [imperative programming](https://en.wikipedia.org/wiki/Imperative_programming))
