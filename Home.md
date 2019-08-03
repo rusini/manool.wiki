@@ -69,7 +69,7 @@ MANOOL is directly suitable for accurately expressing [algorithms](https://en.wi
 According to some primitive synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchmark_(computing)), the MANOOL implementation executes programs notably faster than some competitors and slightly faster or on a par with other competitors.
 
 ### Run-Time Reliability
-When needed, MANOOL programs can be instructed to recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
+When needed, MANOOL programs can be instructed to recover even from [dynamic memory](https://en.wikipedia.org/wiki/Dynamic_memory) (heap and stack) exhaustion.
 
 ### Other Features
 * very compact (or even [minimalist](https://en.wikipedia.org/wiki/Minimalism_(computing))) core language (up to a point where a [meta-circular specification](https://en.wikipedia.org/wiki/Meta-circular_evaluator) might be appropriate)
