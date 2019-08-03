@@ -66,7 +66,7 @@ The MANOOL [translator](https://en.wikipedia.org/wiki/Translator_(computing)) fi
 MANOOL is directly suitable for accurately expressing [algorithms](https://en.wikipedia.org/wiki/Algorithm) (_up to_ [asymptotic computational complexity](https://en.wikipedia.org/wiki/Asymptotic_computational_complexity)) as complex as those that one might find in [computer-science](https://en.wikipedia.org/wiki/Computer_science) (CS) papers where usually some form of [high-level](https://en.wikipedia.org/wiki/High-level_programming_language) [pseudocode](https://en.wikipedia.org/wiki/Pseudocode) is encountered.
 
 ### Run-Time Performance
-According to simple synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchmark_(computing)), the MANOOL implementation executes programs notably faster than some competitors and slightly faster or on a par with other competitors.
+According to some primitive synthetic [benchmarks](https://en.wikipedia.org/wiki/Benchmark_(computing)), the MANOOL implementation executes programs notably faster than some competitors and slightly faster or on a par with other competitors.
 
 ### Run-Time Reliability
 When needed, MANOOL programs can be instructed to recover even from [dynamic memory](https://en.wikipedia.org/wiki/Memory_management) (heap and stack) exhaustion.
