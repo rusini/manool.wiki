@@ -95,7 +95,7 @@ When needed, MANOOL programs can be instructed to recover even from [dynamic mem
 * [multithreading-aware](https://en.wikipedia.org/wiki/Thread_(computing)) implementation, free from [global interpreter lock](https://en.wikipedia.org/wiki/Global_interpreter_lock) (GIL)
 * simple [plug-in](https://en.wikipedia.org/wiki/Plug-in_(computing)) [application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface) (API)
 
-## Influencers
+## Influences
 
 The following programming languages have driven major inspiration for MANOOL (in alphabetical order):
 * [Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)), [APL](https://en.wikipedia.org/wiki/APL_(programming_language))
@@ -110,7 +110,7 @@ The following programming languages have driven major inspiration for MANOOL (in
 * [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)), [Self](https://en.wikipedia.org/wiki/Self_(programming_language)), [SETL2](https://en.wikipedia.org/wiki/SETL), [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk), [Standard ML](https://en.wikipedia.org/wiki/Standard_ML)
 * [Tcl](https://en.wikipedia.org/wiki/Tcl)
 
-And the following programming languages are noteworthy anti-influencers:
+And the following programming languages are noteworthy anti-influences:
 * [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [PHP](https://en.wikipedia.org/wiki/PHP)
 
 -----
