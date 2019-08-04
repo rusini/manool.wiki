@@ -8,7 +8,7 @@ Examples:
 { {extern "manool.org.18/std/0.2/all"} in
 : let rec
   { Fact = -- compile-time constant binding
-    { proc { N } as -- precondition: N.IsInt[] & N >= 0
+    { proc { N } as -- precondition: N.IsI48[] & (N >= 0)
     : if N == 0 then 1 else
       N * Fact[N - 1]
     }
