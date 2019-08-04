@@ -124,7 +124,7 @@ See Also
 
 **[Source Code Repository](https://github.com/rusini/manool)**
 
-**[Beta Releases](https://github.com/rusini/manool/releases)**
+**[Beta Releases](https://github.com/rusini/manool/releases)**&mdash;to download pre-compiled binaries
 
 **<http://manool.org>**
 
