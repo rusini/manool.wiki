@@ -126,6 +126,6 @@ See Also
 
 **[Beta Releases](https://github.com/rusini/manool/releases)**&mdash;to download pre-compiled binaries
 
-**<http://manool.org>**
+**<http://manool.org>**&mdash;official domain (currently redirects to this wiki)
 
 **<info@manool.org>**&mdash;contact email address
