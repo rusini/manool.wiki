@@ -122,7 +122,7 @@ See Also
 
 **[Online Evaluator](http://manool.org/eval.html)**&mdash;to execute short programs in MANOOL and examine results without actually installing or compiling anything yourself
 
-**[Source Code Repository](https://github.com/rusini/manool)**
+**[Source Code Repository](https://github.com/rusini/manool)**&mdash;browse, download, or clone
 
 **[Beta Releases](https://github.com/rusini/manool/releases)**&mdash;to download pre-compiled binaries
 
